@@ -1,0 +1,10 @@
+*.class
+*.log
+*.ser
+*.iml
+.idea/
+.DS_Store
+out/
+target/
+node_modules/
+/.vscode/
